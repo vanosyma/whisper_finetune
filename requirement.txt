@@ -1,0 +1,6 @@
+gradio
+torch
+transformers
+pandas
+evaluate
+sentencepiece
